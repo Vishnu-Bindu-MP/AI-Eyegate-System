@@ -10,18 +10,35 @@ function WorkerProvider({ children }) {
     phone: "",
     contractor: "",
     address: "",
+    state: "",
+    pincode: "",
+    country: "",
     gateAccess: "",
-    areaAccess: "",
+    areaAccess: [],
+    dob: "",
+    labourId: "",
+    permitNumber: "",
+    fromTime: "",
+    toTime: "",
+    natureOfWork: "",
+    otherWork: "",
     fromDate: "",
     toDate: "",
     photo: "",
+    status: "Pending",
+    blacklistReason: "",
   });
+
+  const [workers, setWorkers] = useState([]);
 
   return (
     <WorkerContext.Provider
       value={{
         workerData,
         setWorkerData,
+
+        workers,
+        setWorkers,
       }}
     >
       {children}

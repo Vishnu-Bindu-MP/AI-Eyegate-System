@@ -6,6 +6,10 @@ import ManagerDashboard from "./pages/ManagerDashboard";
 import AIFaceScan from "./pages/AIFaceScan";
 import NewRegistration from "./pages/NewRegistration";
 import GeneratePass from "./pages/GeneratePass";
+import SearchPass from "./pages/SearchPass";
+import BlacklistedWorkers from "./pages/BlacklistedWorkers";
+import ApprovedPasses from "./pages/ApprovedPasses";
+import RejectedPasses from "./pages/RejectedPasses";
 
 function App() {
   return (
@@ -37,9 +41,24 @@ function App() {
           path="/generate-pass"
           element={<GeneratePass />}
         />
-      
-      
-      
+        <Route
+          path="/search-pass"
+          element={<SearchPass />}
+        />
+        <Route
+          path="/blacklisted-workers"
+          element={<BlacklistedWorkers />}
+        />
+        <Route
+          path="/approved-passes"
+          element={<ApprovedPasses />}
+        />
+        <Route
+          path="/rejected-passes"
+          element={<RejectedPasses />}
+        />
+
+
       </Routes>
 
       

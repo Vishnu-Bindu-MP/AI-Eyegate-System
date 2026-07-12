@@ -59,41 +59,77 @@ function RegistrationDashboard() {
           </p>
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow-lg">
-          <FaSearch className="text-4xl mb-4 text-orange-600" />
+        <div
+          onClick={() =>
+            navigate("/search-pass")
+          }
+          className="bg-white p-6 rounded-2xl shadow-lg cursor-pointer hover:scale-105 transition"
+        >
+          <FaSearch
+            className="text-4xl mb-4 text-blue-600"
+          />
+
           <h2 className="text-2xl font-semibold mb-2">
             Search Pass
           </h2>
-          <p>
+
+          <p className="text-gray-600">
             Search worker passes using Labour ID or Aadhaar.
           </p>
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow-lg">
-          <FaBan className="text-4xl mb-4 text-red-600" />
+        <div
+          onClick={() =>
+            navigate("/blacklisted-workers")
+          }
+          className="bg-white p-6 rounded-2xl shadow-lg cursor-pointer hover:scale-105 transition"
+        >
+          <FaBan
+            className="text-4xl mb-4 text-red-600"
+          />
+
           <h2 className="text-2xl font-semibold mb-2">
             Blacklisted Workers
           </h2>
+
           <p>
             View blocked workers and security alerts.
           </p>
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow-lg">
-          <FaCheckCircle className="text-4xl mb-4 text-emerald-600" />
+        <div
+          onClick={() =>
+            navigate("/approved-passes")
+          }
+          className="bg-white p-6 rounded-2xl shadow-lg cursor-pointer hover:scale-105 transition"
+        >
+          <FaCheckCircle
+            className="text-4xl mb-4 text-green-600"
+          />
+
           <h2 className="text-2xl font-semibold mb-2">
             Approved Passes
           </h2>
+
           <p>
             View manager-approved digitally signed passes.
           </p>
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow-lg">
-          <FaTimesCircle className="text-4xl mb-4 text-pink-600" />
+        <div
+          onClick={() =>
+            navigate("/rejected-passes")
+          }
+          className="bg-white p-6 rounded-2xl shadow-lg cursor-pointer hover:scale-105 transition"
+        >
+          <FaTimesCircle
+            className="text-4xl mb-4 text-red-600"
+          />
+
           <h2 className="text-2xl font-semibold mb-2">
             Rejected Passes
           </h2>
+
           <p>
             Review rejected applications and resend requests.
           </p>
